@@ -1,0 +1,51 @@
+╔════════════════════════════════════════════════════════════════╗
+║         QUICK START - PROJETO SE CUIDA MULHER                  ║
+║                 (Versão Rápida)                                 ║
+╚════════════════════════════════════════════════════════════════╝
+
+PRÉ-REQUISITO: Python 3.11+ instalado
+Baixe em: https://www.python.org/downloads/
+⚠️ Marque "Add Python to PATH" na instalação!
+
+═══════════════════════════════════════════════════════════════
+
+PASSO 1: Abra PowerShell/Terminal na pasta do projeto
+
+PASSO 2: Digite estes comandos NA ORDEM:
+
+1) Criar ambiente virtual:
+   python -m venv .venv
+
+2) Ativar ambiente virtual:
+   .venv\Scripts\activate
+   (Você verá (.venv) no terminal = sucesso)
+
+3) Instalar dependências:
+   pip install -r requirements.txt
+
+4) Criar banco de dados:
+   python create_db.py
+
+5) Carregar dados de teste:
+   python populate_db.py
+
+6) RODAR O APP:
+   streamlit run app.py
+
+═══════════════════════════════════════════════════════════════
+
+RESULTADO:
+✓ Navegador abrir em http://localhost:8501
+✓ Dashboard com gráficos visíveis
+✓ Menu com 5 opções
+
+PARAR O APP:
+Pressione Ctrl + C no terminal
+
+PRÓXIMAS VEZES:
+Só precisa fazer passos 2 e 6!
+
+AJUDA:
+Leia o arquivo GUIA_SETUP.md para troubleshooting
+
+═══════════════════════════════════════════════════════════════
